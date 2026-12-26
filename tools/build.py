@@ -11,7 +11,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / "site"
 BASE = "https://andyaltahawiattorney.com"
 EMAIL = "info@directlylisted.com"
-WA = "https://wa.me/19495292500?text=Hello%20Mr.%20Altahawi%20%E2%80%94%20I%20would%20like%20to%20discuss%20a%20cross-border%20matter."
+WA = "https://wa.me/19495292500?text=Hello%20Mr.%20Altahawi%2C%20I%20would%20like%20to%20discuss%20a%20cross-border%20matter."
 TODAY = "2026-12-26"
 
 KEYWORDS_PHP = ROOT.parent / "altahawi-attorney" / "inc" / "seo-keywords.php"
@@ -185,6 +185,7 @@ def head(slug):
 <meta name="description" content="{desc}">
 <meta name="keywords" content="{KW}">
 <link rel="canonical" href="{canonical}">
+{'<link rel="preload" as="image" href="/img/gallery/andy-altahawi-nyse-opening-bell.jpg" fetchpriority="high">' if slug == "" else ""}
 {robots}<meta property="og:type" content="website">
 <meta property="og:site_name" content="Andy Altahawi, Cross-Border Counsel">
 <meta property="og:title" content="{title}">
@@ -197,14 +198,14 @@ def head(slug):
 <meta name="twitter:title" content="{title}">
 <meta name="twitter:description" content="{desc}">
 <meta name="twitter:image" content="{BASE}/img/profile.jpg">
-<meta name="theme-color" content="#c8cfd9">
+<meta name="theme-color" content="#0c0b08">
 <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/img/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="icon" href="/img/favicon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;700;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/css/site.css">
 <script type="application/ld+json">{json_ld(slug)}</script>
 </head>
@@ -219,7 +220,7 @@ def nav(slug):
 <header class="site-nav">
   <div class="container">
     <a class="brand" href="/" aria-label="Andy Altahawi, home">
-      <span class="brand-seal" aria-hidden="true"><svg viewBox="0 0 64 64" width="34" height="34"><rect width="64" height="64" fill="var(--color-ink)"/><g fill="none" stroke-linecap="square"><path d="M6 51 L19 13 L32 51" stroke="var(--color-sheet)" stroke-width="5.2"/><path d="M32 51 L45 13 L58 51" stroke="var(--color-sheet)" stroke-width="5.2"/><path d="M8 39 L56 39" stroke="var(--color-accent)" stroke-width="4.4"/></g></svg></span>
+      <span class="brand-seal" aria-hidden="true"><svg viewBox="0 0 64 64" width="34" height="34"><rect width="64" height="64" fill="var(--color-ink)"/><g fill="none" stroke-linecap="square"><path d="M6 51 L19 13 L32 51" stroke="var(--color-paper)" stroke-width="5.2"/><path d="M32 51 L45 13 L58 51" stroke="var(--color-paper)" stroke-width="5.2"/><path d="M8 39 L56 39" stroke="var(--color-accent)" stroke-width="4.4"/></g></svg></span>
       <span><span class="brand-name">Andy Altahawi</span>
       <span class="brand-tag">Cross-border counsel</span></span>
     </a>
@@ -291,14 +292,14 @@ def page_hero(h1, lead=None, fileline=None):
 
 
 # ----------------------------------------------------------------- home
-BELL_W, BELL_H = 0, 0  # filled in main()
+BELL_W = BELL_H = FLOOR_W = FLOOR_H = CELLP_W = CELLP_H = 0  # filled in main()
 
 def home_body():
     rows = [
         ("1986", 'Law degree, Cairo University Law School', ""),
         ("1988", "Admitted to the bar; in continuous cross-border practice since", ""),
         ("1994 to 1998", "Senior Vice President, Investment Banking, Prudential Securities", ""),
-        ("1998 to 2007", "Founded Adamson Brothers Inc., SEC- and FINRA-registered broker-dealer",
+        ("1998", "Founded Adamson Brothers Inc., SEC- and FINRA-registered broker-dealer",
          '<a href="https://brokercheck.finra.org/firm/summary/46684" target="_blank" rel="noopener">CRD #46684, BrokerCheck</a>'),
         ("1999", "Ph.D. in Finance, University of Szeged", ""),
         ("2026", "Four comment letters in the SEC public rulemaking file",
@@ -309,34 +310,21 @@ def home_body():
         for i, (y, e, s) in enumerate(rows))
     trs += f'\n<tr class="points" style="--i:{len(rows)}"><td class="yr">In full</td><td>The complete professional and regulatory record, from the primary sources</td><td class="src"><a href="https://andyaltahawi.com/record/">andyaltahawi.com/record</a></td></tr>'
     return f"""{head('')}{nav('')}
-<section class="hero container">
-  <div class="sheet">
-    <div class="sheet-page">
-      <div class="sheet-head"><h2>Practice register</h2><span class="num">1986 to 2026</span></div>
-      <table class="register"><tbody>
-{trs}
-      </tbody></table>
-    </div>
-    <p class="sheet-caption">Every entry in this register is verifiable at its source.</p>
-  </div>
-  <div class="hero-base">
-    <h1>One counsel, every jurisdiction your transaction touches.</h1>
-    <div class="hero-side">
-      <p class="lead">Cross-border counsel since 1988, with admitted co-counsel in every seat.</p>
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="/contact/">Request a confidential consultation</a>
-        <a class="btn" href="/cross-border-practice/">How the practice works</a>
-      </div>
+<section class="hero-photo">
+  <img src="/img/gallery/andy-altahawi-nyse-opening-bell.jpg" alt="Andy Altahawi ringing the opening bell on the floor of the New York Stock Exchange" width="{BELL_W}" height="{BELL_H}" fetchpriority="high">
+  <div class="hero-block">
+    <h1>One counsel, every jurisdiction.</h1>
+    <p class="lead">Cross-border transactions with admitted co-counsel in every seat, since 1988.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="/contact/">Request a confidential consultation</a>
+      <a class="btn btn-ghost" href="/cross-border-practice/">How the practice works</a>
     </div>
   </div>
 </section>
 
-<section class="section well">
+<section class="section">
   <div class="container claim-wrap reveal">
-    <div>
-      <div class="claim-rule"></div>
-      <p class="claim">Transactions do not respect borders. Law licenses do.</p>
-    </div>
+    <p class="claim">Transactions do not respect borders. Law licenses do.</p>
     <div class="claim-aside">
       <p>A company incorporated in one country, operating in a second and listing in a third is one project running through three legal systems. The practice that works is coordinated co-counsel: one counsel who holds the whole transaction, with admitted attorneys in each seat.</p>
       <a href="/cross-border-practice/">Read how engagements are structured</a>
@@ -361,8 +349,8 @@ def home_body():
 <section class="section">
   <div class="container split reveal">
     <figure class="photo">
-      <img src="/img/gallery/andy-altahawi-nyse-opening-bell.jpg" alt="Andy Altahawi applauding at the New York Stock Exchange opening bell" width="{BELL_W}" height="{BELL_H}" style="object-position:45% 25%" fetchpriority="low">
-      <figcaption>Andy Altahawi at the New York Stock Exchange opening bell.</figcaption>
+      <img src="/img/gallery/andy-altahawi-trading-floor.jpg" alt="Andy Altahawi on a trading floor with the S&amp;P, Dow and NASDAQ tape rolling behind him" width="{FLOOR_W}" height="{FLOOR_H}" style="object-position:50% 25%" loading="lazy">
+      <figcaption>On the trading floor: the S&amp;P, Dow and NASDAQ tape.</figcaption>
     </figure>
     <div class="split-copy">
       <h2>Going public without an IPO</h2>
@@ -380,12 +368,22 @@ def home_body():
 <section class="section">
   <div class="container">
     <div class="section-head reveal"><h2>Where the practice operates</h2></div>
-    <div class="rows reveal">
-      <div class="row2"><h3>United States</h3><p>Listing advisory and consultancy; all U.S. legal advice and opinions through co-counsel with U.S.-admitted securities attorneys.</p></div>
-      <div class="row2"><h3>United Kingdom and Europe</h3><p>Co-counsel with capital markets and corporate firms; European issuers approaching the U.S. exchanges.</p></div>
-      <div class="row2"><h3>Middle East and North Africa</h3><p>Rooted in the region since 1988: corporate structuring, arbitration and governance counsel.</p></div>
-      <div class="row2"><h3>Asia-Pacific and beyond</h3><p>Local counsel coordination for issuers seeking U.S. market access; one team, one timetable.</p></div>
+    <div class="cells reveal">
+      <div class="cell cell-lead"><h3>United States</h3><p>Listing advisory and consultancy; all U.S. legal advice and opinions through co-counsel with U.S.-admitted securities attorneys.</p></div>
+      <div class="cell"><h3>United Kingdom and Europe</h3><p>Co-counsel with capital markets and corporate firms; European issuers approaching the U.S. exchanges.</p></div>
+      <div class="cell cell-ink"><h3>Middle East and North Africa</h3><p>Rooted in the region since 1988: corporate structuring, arbitration and governance counsel.</p></div>
+      <div class="cell"><h3>Asia-Pacific and beyond</h3><p>Local counsel coordination for issuers seeking U.S. market access; one team, one timetable.</p></div>
+      <div class="cell cell-photo"><img src="/img/gallery/andy-altahawi-nyse-office.jpg" alt="Andy Altahawi in conference overlooking the New York Stock Exchange facade on Broad Street" width="{CELLP_W}" height="{CELLP_H}" loading="lazy"></div>
     </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head reveal"><h2>Practice register</h2><p class="lead">Every entry is verifiable at its source. 1986 to 2026.</p></div>
+    <table class="register reveal"><tbody>
+{trs}
+    </tbody></table>
   </div>
 </section>
 
@@ -393,7 +391,6 @@ def home_body():
   <div class="container reveal">
     <div class="section-head"><h2>The public file</h2><p class="lead">Mr. Altahawi argues his positions where the record lives: the SEC's public comment file.</p></div>
     <div class="file">
-      <span class="cols"><span class="fn">file-no</span>rulemaking</span><br>
       <span class="fn num">S7-2026-20</span><a href="https://www.sec.gov/comments/S7-2026-20/s7202620-996359-3131006.pdf" target="_blank" rel="noopener">The trade-through rule and locked and crossed markets</a><br>
       <span class="fn num">4-913</span><a href="https://www.sec.gov/comments/4-913/4913-997699-3142926.pdf" target="_blank" rel="noopener">Roundtable on preparations for 24-hour trading</a><br>
       <span class="fn num">S7-2026-25</span><a href="https://www.sec.gov/comments/S7-2026-25/s7202625-997759-3143107.pdf" target="_blank" rel="noopener">Electronic delivery under the federal securities laws</a><br>
@@ -441,7 +438,7 @@ def about_body():
 <p>Andy Altahawi has spent his career at the intersection of two demanding disciplines. He earned his law degree from Cairo University Law School in 1986 and was admitted to the bar in 1988, building a cross-border practice in corporate structuring, commercial arbitration, and governance counsel, with reciprocal admissions in several jurisdictions and regular co-counsel work alongside U.S.-admitted attorneys. He also holds a Ph.D. in finance from the University of Szeged.</p>
 <p>From 1994 to 1998 he served in the U.S. securities industry as a Senior Vice President in the Investment Banking division of Prudential Securities, then one of the country's leading full-service investment banks, working on public offerings, private placements, and structured corporate finance during the tenure of Hardwick &ldquo;Wick&rdquo; Simmons, then President and CEO of Prudential Securities and later Chairman and CEO of Nasdaq.</p>
 <h2>Adamson Brothers</h2>
-<p>In 1998 he founded Adamson Brothers, Inc., an SEC- and FINRA-registered broker-dealer (CRD #46684) that grew into a multi-office investment bank active in equity and bond trading, market making, and corporate finance from 1998 to 2007, raising capital for issuer clients across technology, life sciences, real estate, and other sectors. Following the restructuring of the broker-dealer industry, Adamson Brothers transitioned into the capital markets advisory firm he leads today.</p>
+<p>In 1998 he founded Adamson Brothers, Inc., an SEC- and FINRA-registered broker-dealer (CRD #46684) that grew into a multi-office investment bank active in equity and bond trading, market making, and corporate finance from 1999 to 2007, raising capital for issuer clients across technology, life sciences, real estate, and other sectors. Following the restructuring of the broker-dealer industry, Adamson Brothers transitioned into the capital markets advisory firm he leads today.</p>
 <p>Throughout its operation as a FINRA-registered broker-dealer, Adamson Brothers was never the subject of a customer complaint or a regulatory citation from FINRA or the NASD: a clean record across a decade of multi-office trading, market making, and corporate finance. Mr. Altahawi's own registered career from 1994 was likewise free of customer complaints. His professional and regulatory record is published at <a href="/record/">Record and Regulatory History</a>.</p>
 <p>Over his registered career he held the Series 3, 4, 6, 7, 24, 55, 63, 65, and 79 examinations. His full registration history is public.</p>
 <h2>The cross-border practice</h2>
@@ -649,7 +646,7 @@ def sec_comments_body():
     return (head("sec-comments") + nav("sec-comments")
             + page_hero("Public SEC comments on regulations in the public discourse",
                         fileline="Public comment letters, U.S. Securities and Exchange Commission")
-            + f'<div class="container"><div class="article full"><div class="prose">{intro}<div class="letters">{cards}</div>{outro}</div></div></div>'
+            + f'<div class="container"><div class="article full"><div class="prose">{intro}</div><div class="letters">{cards}</div><div class="prose">{outro}</div></div></div>'
             + FOOTER)
 
 
@@ -745,8 +742,10 @@ def sitemap_xml():
 
 
 def main():
-    global BELL_W, BELL_H
+    global BELL_W, BELL_H, FLOOR_W, FLOOR_H, CELLP_W, CELLP_H
     BELL_W, BELL_H = img_size("img/gallery/andy-altahawi-nyse-opening-bell.jpg")
+    FLOOR_W, FLOOR_H = img_size("img/gallery/andy-altahawi-trading-floor.jpg")
+    CELLP_W, CELLP_H = img_size("img/gallery/andy-altahawi-nyse-office.jpg")
 
     out = {
         "index.html": home_body(),
