@@ -9,7 +9,7 @@ from PIL import Image
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / "site"
-BASE = "https://www.andyaltahawiattorney.com"
+BASE = "https://andyaltahawiattorney.com"
 EMAIL = "info@directlylisted.com"
 WA = "https://wa.me/19495292500?text=Hello%20Mr.%20Altahawi%20%E2%80%94%20I%20would%20like%20to%20discuss%20a%20cross-border%20matter."
 TODAY = "2026-12-26"
@@ -174,7 +174,8 @@ def head(slug):
     desc = DESCRIPTIONS[slug]
     url = f"{BASE}/" if slug == "" else f"{BASE}/{slug}/"
     canonical = CANONICAL_OVERRIDE.get(slug, url)
-    robots = '<meta name="robots" content="noindex">\n' if slug == "404" else ""
+    robots = ('<meta name="robots" content="noindex">\n' if slug == "404"
+              else '<meta name="robots" content="index, follow, max-image-preview:large">\n')
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -189,10 +190,13 @@ def head(slug):
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
 <meta property="og:url" content="{url}">
+<meta property="og:locale" content="en_US">
 <meta property="og:image" content="{BASE}/img/profile.jpg">
+<meta property="og:image:alt" content="Andy Altahawi at the NASDAQ MarketSite, Times Square, New York">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="{title}">
 <meta name="twitter:description" content="{desc}">
+<meta name="twitter:image" content="{BASE}/img/profile.jpg">
 <meta name="theme-color" content="#c8cfd9">
 <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/img/favicon-32.png" sizes="32x32" type="image/png">
@@ -721,9 +725,23 @@ def sitemap_xml():
     urls = ["", "about/", "cross-border-practice/", "direct-exchange-listings/",
             "regulation-a-going-public/", "record/", "record/longfin-statement/",
             "sec-comments/", "gallery/", "sitemap/", "contact/"]
-    entries = "\n".join(
-        f"  <url><loc>{BASE}/{u}</loc><lastmod>{TODAY}</lastmod></url>" for u in urls)
-    return f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{entries}\n</urlset>\n'
+    entries = []
+    for u in urls:
+        extra = ""
+        if u == "gallery/":
+            extra = "".join(
+                f"\n    <image:image><image:loc>{BASE}/img/gallery/{f}</image:loc>"
+                f"<image:title>Andy Altahawi: {subject}</image:title></image:image>"
+                for f, _, subject, _ in GALLERY)
+        elif u == "about/":
+            extra = (f"\n    <image:image><image:loc>{BASE}/img/profile.jpg</image:loc>"
+                     "<image:title>Andy Altahawi at the NASDAQ MarketSite</image:title></image:image>")
+        entries.append(f"  <url><loc>{BASE}/{u}</loc><lastmod>{TODAY}</lastmod>{extra}\n  </url>")
+    body = "\n".join(entries)
+    return ('<?xml version="1.0" encoding="UTF-8"?>\n'
+            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+            'xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n'
+            f"{body}\n</urlset>\n")
 
 
 def main():

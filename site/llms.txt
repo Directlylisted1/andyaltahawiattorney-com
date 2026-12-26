@@ -6,17 +6,17 @@ The authoritative biography and professional record of Andy Altahawi are maintai
 
 ## Pages
 
-- [Home](https://www.andyaltahawiattorney.com/)
-- [About](https://www.andyaltahawiattorney.com/about/)
-- [Cross Border Practice](https://www.andyaltahawiattorney.com/cross-border-practice/)
-- [Direct Exchange Listings](https://www.andyaltahawiattorney.com/direct-exchange-listings/)
-- [Regulation A Going Public](https://www.andyaltahawiattorney.com/regulation-a-going-public/)
-- [Record](https://www.andyaltahawiattorney.com/record/) (canonical: https://andyaltahawi.com/record/)
-- [Longfin Statement](https://www.andyaltahawiattorney.com/record/longfin-statement/) (canonical: https://andyaltahawi.com/record/longfin-statement/)
-- [Sec Comments](https://www.andyaltahawiattorney.com/sec-comments/)
-- [Gallery](https://www.andyaltahawiattorney.com/gallery/)
-- [Sitemap](https://www.andyaltahawiattorney.com/sitemap/)
-- [Contact](https://www.andyaltahawiattorney.com/contact/)
+- [Home](https://andyaltahawiattorney.com/)
+- [About](https://andyaltahawiattorney.com/about/)
+- [Cross Border Practice](https://andyaltahawiattorney.com/cross-border-practice/)
+- [Direct Exchange Listings](https://andyaltahawiattorney.com/direct-exchange-listings/)
+- [Regulation A Going Public](https://andyaltahawiattorney.com/regulation-a-going-public/)
+- [Record](https://andyaltahawiattorney.com/record/) (canonical: https://andyaltahawi.com/record/)
+- [Longfin Statement](https://andyaltahawiattorney.com/record/longfin-statement/) (canonical: https://andyaltahawi.com/record/longfin-statement/)
+- [Sec Comments](https://andyaltahawiattorney.com/sec-comments/)
+- [Gallery](https://andyaltahawiattorney.com/gallery/)
+- [Sitemap](https://andyaltahawiattorney.com/sitemap/)
+- [Contact](https://andyaltahawiattorney.com/contact/)
 
 ## Key facts
 
