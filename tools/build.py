@@ -70,17 +70,17 @@ GALLERY = [
 ]
 
 DESCRIPTIONS = {
-    "": "Andy Altahawi: cross-border legal practice and capital markets counsel. Co-counseling with U.S.-admitted, European, and other cross-border attorneys on capital markets and legal matters; direct exchange listings on NASDAQ and NYSE; Regulation A+ offerings, self-directed by the issuer.",
+    "": "Andy Altahawi: cross-border legal practice and capital markets counsel. Co-counseling with U.S.-admitted, European, and other cross-border attorneys on capital markets and legal matters; direct exchange listings on NASDAQ and NYSE; issuer-driven Regulation A+ offerings, self-directed by the issuer.",
     "about": "About Andy Altahawi: international attorney (Cairo University Law School 1986, bar admission 1988, Ph.D. in finance from the University of Szeged), SVP of Investment Banking at Prudential Securities 1994 to 1998, founder of Adamson Brothers (SEC/FINRA broker-dealer, CRD #46684). Cross-border counsel co-counseling with U.S.-admitted attorneys.",
     "cross-border-practice": "The cross-border legal practice of Andy Altahawi: coordinated co-counsel with U.S.-admitted, European, Middle Eastern, and Asian attorneys on capital markets, corporate structuring, international arbitration, and governance. One counsel across every jurisdiction a transaction touches.",
     "direct-exchange-listings": "Direct exchange listings on NASDAQ and NYSE: going public without an IPO. Market-set pricing, no lock-up, no underwriting discount. NASDAQ and NYSE direct listing requirements, uplistings from OTC markets, and the cross-border structuring behind an international issuer's U.S. listing.",
-    "regulation-a-going-public": "Regulation A+ Tier 2 offerings up to $75 million, the JOBS Act mini-IPO: testing the waters, Form 1-A, SEC qualification, and pairing a raise, self-directed by the issuer, with a NASDAQ or NYSE listing. Plus S-1, Reg D 506(b)/506(c), and Reg S offshore tracks.",
+    "regulation-a-going-public": "Issuer-driven Regulation A+ Tier 2 offerings up to $75 million, the JOBS Act mini-IPO: testing the waters, Form 1-A, SEC qualification, and pairing a raise, self-directed by the issuer, with a NASDAQ or NYSE listing. Plus S-1, Reg D 506(b)/506(c), and Reg S offshore tracks.",
     "record": "Record and Regulatory History of Andy Altahawi: the four-decade career record with primary sources, maintained on his official website andyaltahawi.com.",
     "record/longfin-statement": "Mr. Altahawi's statement concerning the Longfin matter is published on his official website, andyaltahawi.com.",
     "sec-comments": "Andy Altahawi public SEC comments on certain regulations discussed in the public discourse: Regulation NMS trade-through rule and locked/crossed markets (S7-2026-20), the 24-hour trading roundtable (4-913), electronic delivery under the federal securities laws (S7-2026-25), and Regulation Crypto Assets (S7-2026-27). Each comment letter is readable in full as a PDF on sec.gov.",
     "gallery": "Photo gallery of Andy Altahawi, international attorney and cross-border counsel: at the NASDAQ MarketSite and NYSE, on Wall Street, in Dubai, and across the practice's markets, each photograph captioned.",
     "sitemap": "Sitemap of andyaltahawiattorney.com: every page of Andy Altahawi's cross-border legal practice site, plus the machine-readable XML sitemap for search engines.",
-    "contact": "Contact Andy Altahawi for confidential consultations on cross-border legal matters, NASDAQ and NYSE direct listings, and Regulation A+ offerings. Law firm co-counsel inquiries welcome. Email info@directlylisted.com or WhatsApp +1 949-529-2500.",
+    "contact": "Contact Andy Altahawi for confidential consultations on cross-border legal matters, NASDAQ and NYSE direct listings, and issuer-driven Regulation A+ offerings. Law firm co-counsel inquiries welcome. Email info@directlylisted.com or WhatsApp +1 949-529-2500.",
     "404": "Page not found on andyaltahawiattorney.com.",
 }
 
@@ -134,7 +134,7 @@ def json_ld(slug):
          "knowsAbout": ["cross-border legal practice", "co-counsel with U.S.-admitted attorneys",
                         "cross-border corporate structuring", "international commercial arbitration",
                         "NASDAQ direct listing", "NYSE direct listing", "Direct exchange listing",
-                        "Regulation A+ offerings", "Mini-IPO", "Going public without an IPO",
+                        "Issuer-driven Regulation A+ offerings", "Mini-IPO", "Going public without an IPO",
                         "Regulation D", "Regulation S", "S-1 registration", "foreign issuer U.S. listings"],
          "url": f"{BASE}/about/", "image": f"{BASE}/img/profile.jpg",
          "sameAs": ["https://www.linkedin.com/company/directly-listed"]},
@@ -150,7 +150,7 @@ def json_ld(slug):
          "serviceType": ["Cross-Border Legal Counsel", "Co-Counsel with U.S.-Admitted Attorneys",
                          "Cross-Border Capital Markets", "International Commercial Arbitration",
                          "Cross-Border Corporate Structuring", "Direct NASDAQ Listings",
-                         "Direct NYSE Listings", "Regulation A+ Mini-IPO Offerings (self-directed by the issuer)",
+                         "Direct NYSE Listings", "Issuer-Driven Regulation A+ Mini-IPO Offerings (self-directed by the issuer)",
                          "S-1 Registration Support", "Listing Readiness Assessment"]},
     ]
     if slug not in ("", "404"):
@@ -268,7 +268,7 @@ FOOTER = f"""</main>
         </ul>
       </div>
     </div>
-    <p class="footer-note"><strong>Important message:</strong> Andy Altahawi is an international non-U.S. attorney and capital markets consultant. Neither he nor Adamson Brothers Corp. is a registered broker-dealer, investment adviser or funding portal. Matters requiring U.S. legal advice or legal opinions are handled by U.S.-admitted counsel. Any securities offering described on this site is conducted and self-directed by the issuer itself; neither Mr. Altahawi nor Adamson Brothers Corp. offers or sells securities. Nothing on this website constitutes legal, investment, or tax advice, an offer to sell securities, or a solicitation of an offer to buy securities. Visitors should consult their own qualified advisors before acting on any information presented here.</p>
+    <p class="footer-note"><strong>Important message:</strong> Andy Altahawi is an international non-U.S. attorney and capital markets consultant. Neither he nor Adamson Brothers Corp. is a registered broker-dealer, investment adviser or funding portal. Matters requiring U.S. legal advice or legal opinions are handled by U.S.-admitted counsel. Any securities offering described on this site is issuer-driven: conducted and self-directed by the issuer itself; neither Mr. Altahawi nor Adamson Brothers Corp. offers or sells securities. Nothing on this website constitutes legal, investment, or tax advice, an offer to sell securities, or a solicitation of an offer to buy securities. Visitors should consult their own qualified advisors before acting on any information presented here.</p>
     <div class="footer-legal">
       <span>&copy; 2026 Andy Altahawi, Adamson Brothers Corp.</span>
       <a href="/record/">Regulatory history</a>
@@ -338,7 +338,7 @@ def home_body():
     <div class="index reveal">
       <div class="index-row"><span class="no">I</span><h3><a href="/cross-border-practice/">Cross-border capital markets</a></h3><p>Foreign issuers entering the U.S. markets, with admitted co-counsel in every seat.</p></div>
       <div class="index-row"><span class="no">II</span><h3><a href="/direct-exchange-listings/">Direct exchange listings</a></h3><p>NASDAQ and NYSE without an IPO: market pricing, no lock-up.</p></div>
-      <div class="index-row"><span class="no">III</span><h3><a href="/regulation-a-going-public/">Regulation A+ and offerings</a></h3><p>Tier 2 raises to $75 million, self-directed by the issuer.</p></div>
+      <div class="index-row"><span class="no">III</span><h3><a href="/regulation-a-going-public/">Regulation A+ and issuer-driven offerings</a></h3><p>Issuer-driven Tier 2 raises to $75 million, self-directed by the issuer.</p></div>
       <div class="index-row"><span class="no">IV</span><h3><a href="/cross-border-practice/">Corporate structuring</a></h3><p>Structures built to survive regulators, auditors and exchanges.</p></div>
       <div class="index-row"><span class="no">V</span><h3><a href="/cross-border-practice/">International arbitration</a></h3><p>Disputes spanning legal systems, enforcement coordinated across them.</p></div>
       <div class="index-row"><span class="no">VI</span><h3><a href="/contact/">Co-counsel to law firms</a></h3><p>Discrete engagements inside another firm's cross-border mandate.</p></div>
@@ -442,11 +442,11 @@ def about_body():
 <p>Throughout its operation as a FINRA-registered broker-dealer, Adamson Brothers was never the subject of a customer complaint or a regulatory citation from FINRA or the NASD: a clean record across a decade of multi-office trading, market making, and corporate finance. Mr. Altahawi's own registered career from 1994 was likewise free of customer complaints. His professional and regulatory record is published at <a href="/record/">Record and Regulatory History</a>.</p>
 <p>Over his registered career he held the Series 3, 4, 6, 7, 24, 55, 63, 65, and 79 examinations. His full registration history is public.</p>
 <h2>The cross-border practice</h2>
-<p>The through-line of both careers is the border. A founder in Cairo or Dubai listing in New York; a European group restructuring its holding company before a U.S. offering; a U.S. law firm whose client's dispute sits in a Middle Eastern arbitration. Each of these is one transaction living in several legal systems at once. Mr. Altahawi's practice is built for exactly that: he coordinates the whole matter and works in co-counsel with admitted attorneys in each jurisdiction it touches, U.S.-admitted securities counsel for the American piece, European counsel for the European piece, and local counsel elsewhere. See <a href="/cross-border-practice/">the cross-border practice</a> for how these engagements are structured.</p>
+<p>The through-line of both careers is the border. A founder in Cairo or Dubai listing in New York; a European group restructuring its holding company before an issuer-driven U.S. offering; a U.S. law firm whose client's dispute sits in a Middle Eastern arbitration. Each of these is one transaction living in several legal systems at once. Mr. Altahawi's practice is built for exactly that: he coordinates the whole matter and works in co-counsel with admitted attorneys in each jurisdiction it touches, U.S.-admitted securities counsel for the American piece, European counsel for the European piece, and local counsel elsewhere. See <a href="/cross-border-practice/">the cross-border practice</a> for how these engagements are structured.</p>
 <h2>The direct listing specialty</h2>
-<p>Mr. Altahawi is best known for his work on direct exchange listings, taking companies onto NASDAQ and the New York Stock Exchange without a traditional underwritten IPO, and on Regulation A+ offerings under the JOBS Act, the &ldquo;mini-IPO&rdquo; path that opened the public markets to growth companies. For international issuers, this is where the two halves of his career meet: the listing method is American; the companies, shareholders, and structures are usually not.</p>
+<p>Mr. Altahawi is best known for his work on direct exchange listings, taking companies onto NASDAQ and the New York Stock Exchange without a traditional underwritten IPO, and on issuer-driven Regulation A+ offerings under the JOBS Act, the &ldquo;mini-IPO&rdquo; path that opened the public markets to growth companies. For international issuers, this is where the two halves of his career meet: the listing method is American; the companies, shareholders, and structures are usually not.</p>
 <h2>How the practice works</h2>
-<p>Mr. Altahawi is an international non-U.S. attorney and does not practice U.S. securities law. His U.S. work is listing advisory and consultancy: readiness assessment, exchange qualification strategy, offering preparation, and transaction coordination. Wherever a matter touches U.S. law, it is handled in co-counsel with U.S.-admitted securities attorneys, who provide the U.S. legal advice and opinions. The same principle governs every other jurisdiction: admitted counsel in every seat, one coordinated team.</p>
+<p>Mr. Altahawi is an international non-U.S. attorney and does not practice U.S. securities law. His U.S. work is listing advisory and consultancy: readiness assessment, exchange qualification strategy, preparation of issuer-driven offerings, and transaction coordination. Wherever a matter touches U.S. law, it is handled in co-counsel with U.S.-admitted securities attorneys, who provide the U.S. legal advice and opinions. The same principle governs every other jurisdiction: admitted counsel in every seat, one coordinated team.</p>
 <h2>The record, published</h2>
 <p>Mr. Altahawi publishes his professional and regulatory record, from the primary sources, including a full account of the one regulatory matter in his career and his statement on it. Read it at <a href="/record/">Record and Regulatory History</a>.</p>
 """
@@ -465,7 +465,7 @@ def practice_body():
 <ul>
 <li><strong>Foreign issuers entering the U.S. markets.</strong> Structure and readiness for a NASDAQ or NYSE listing, coordination of the disclosure document with U.S.-admitted securities counsel, and management of the home-jurisdiction workstreams (corporate approvals, regulatory notifications, shareholder matters) that a U.S. team cannot reach.</li>
 <li><strong>Direct exchange listings.</strong> The non-IPO path onto NASDAQ and NYSE, described in full at <a href="/direct-exchange-listings/">Direct Exchange Listings</a>. The concept is the same for every issuer; for cross-border companies, the structuring that precedes it is where the engagement is won or lost.</li>
-<li><strong>Offerings across borders.</strong> Regulation A+ and S-1 tracks for the U.S. raise, Regulation S for the offshore tranche, and Regulation D placements to accredited investors, sequenced so the offerings do not trip over each other, and every raise conducted and self-directed by the issuer itself. See <a href="/regulation-a-going-public/">Regulation A+ and Going Public</a>.</li>
+<li><strong>Issuer-driven offerings across borders.</strong> Regulation A+ and S-1 tracks for the U.S. raise, Regulation S for the offshore tranche, and Regulation D placements to accredited investors, sequenced so the offerings do not trip over each other, and every raise conducted and self-directed by the issuer itself. See <a href="/regulation-a-going-public/">Regulation A+ and Going Public</a>.</li>
 <li><strong>Pre-listing restructuring.</strong> Holding-company formation, redomiciliation, share reorganizations, and governance build-out so that the entity presented to the exchange and the SEC is clean, auditable, and eligible.</li>
 </ul>
 <h2>Legal matters beyond the markets</h2>
@@ -509,7 +509,7 @@ def listings_body():
 <li><strong>Market-set pricing.</strong> The opening price is discovered by supply and demand at the open, not fixed the night before by a syndicate.</li>
 <li><strong>No lock-up.</strong> Existing holders may sell from the first day of trading, subject to securities law.</li>
 <li><strong>Lower cost.</strong> No 7% underwriting discount; advisory, legal, audit, and exchange fees only.</li>
-<li><strong>No dilution requirement.</strong> A company that does not need new capital does not have to issue new shares to go public; one that does can pair the listing with a Regulation A+ or registered offering, conducted and self-directed by the issuer itself.</li>
+<li><strong>No dilution requirement.</strong> A company that does not need new capital does not have to issue new shares to go public; one that does can pair the listing with an issuer-driven Regulation A+ or registered offering, conducted and self-directed by the issuer itself.</li>
 <li><strong>Same exchange, same ticker, same credibility.</strong> A directly listed company on NASDAQ or NYSE is a listed company, full stop.</li>
 </ul>
 <h2>NASDAQ direct listing: the standards in brief</h2>
@@ -537,7 +537,7 @@ def listings_body():
 <h2>The cross-border dimension</h2>
 <p>For an international issuer, the listing standards above are the visible half of the work. The invisible half is getting the company to the starting line: a holding structure the SEC and the exchange can accept, audited financials under acceptable standards, governance that satisfies the exchange's rules, and home-jurisdiction approvals completed in the right order. That structuring is the heart of <a href="/cross-border-practice/">the cross-border practice</a>.</p>
 <h2>The engagement</h2>
-<p>Mr. Altahawi's role is the listing advisor's role: readiness assessment, gap analysis against exchange standards, coordination of the disclosure document with U.S.-admitted securities counsel and auditors, the exchange application and dialogue with the exchange's listing qualifications staff, and the run-up to the first day of trading. Where new capital is part of the plan, the listing is paired with a <a href="/regulation-a-going-public/">Regulation A+ offering or S-1 registered offering</a>, self-directed by the issuer.</p>
+<p>Mr. Altahawi's role is the listing advisor's role: readiness assessment, gap analysis against exchange standards, coordination of the disclosure document with U.S.-admitted securities counsel and auditors, the exchange application and dialogue with the exchange's listing qualifications staff, and the run-up to the first day of trading. Where new capital is part of the plan, the listing is paired with an issuer-driven <a href="/regulation-a-going-public/">Regulation A+ offering or S-1 registered offering</a>, self-directed by the issuer.</p>
 <hr>
 <p>Begin with a confidential readiness conversation: <a href="/contact/">contact the practice</a> or <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
 """
@@ -550,7 +550,7 @@ def listings_body():
 def rega_body():
     prose = f"""
 <h2>Regulation A+ in one paragraph</h2>
-<p>Regulation A+ (Title IV of the JOBS Act) lets a company offer securities to the general public, accredited and non-accredited investors alike, with an SEC-qualified offering circular (Form 1-A) instead of a full registration statement. Tier 2 allows up to $75 million in a rolling twelve-month period, preempts state blue-sky review, permits &ldquo;testing the waters&rdquo; before filing, and produces freely tradable securities. Paired with an exchange application, it is the &ldquo;mini-IPO&rdquo;: a public raise and a NASDAQ or NYSE listing in one coordinated process, with the raise itself conducted and self-directed by the issuer.</p>
+<p>Regulation A+ (Title IV of the JOBS Act) lets a company offer securities to the general public, accredited and non-accredited investors alike, with an SEC-qualified offering circular (Form 1-A) instead of a full registration statement. Tier 2 allows up to $75 million in a rolling twelve-month period, preempts state blue-sky review, permits &ldquo;testing the waters&rdquo; before filing, and produces freely tradable securities. Paired with an exchange application, it is the &ldquo;mini-IPO&rdquo;: an issuer-driven public raise and a NASDAQ or NYSE listing in one coordinated process, with the raise itself conducted and self-directed by the issuer.</p>
 <h2>Where each tool fits</h2>
 <table>
 <thead><tr><th>Tool</th><th>Best for</th></tr></thead>
@@ -558,14 +558,14 @@ def rega_body():
 <tr><td>Regulation A+ (Tier 2)</td><td>Public raises up to $75M from a broad investor base; consumer-facing brands with communities; listing vehicles</td></tr>
 <tr><td>S-1 registration</td><td>Larger raises, institutional audiences, or a pure direct listing with no concurrent raise</td></tr>
 <tr><td>Regulation D 506(b)/506(c)</td><td>Private placements to accredited investors: quiet, fast, no SEC qualification</td></tr>
-<tr><td>Regulation S</td><td>Offshore offerings to non-U.S. investors alongside a domestic track</td></tr>
+<tr><td>Regulation S</td><td>Issuer-driven offshore offerings to non-U.S. investors alongside a domestic track</td></tr>
 </tbody>
 </table>
 <h2>The Regulation A+ process</h2>
 <ol>
 <li><strong>Test the waters.</strong> Gauge investor interest publicly before committing to the filing.</li>
 <li><strong>Prepare Form 1-A.</strong> The offering circular, with two years of audited financials for Tier 2.</li>
-<li><strong>SEC qualification.</strong> Respond to staff comments through qualification of the offering.</li>
+<li><strong>SEC qualification.</strong> Respond to staff comments through qualification of the issuer-driven offering.</li>
 <li><strong>Raise and close.</strong> The issuer conducts its own offering, self-directed, through its own offering page or a broker-dealer the issuer engages. Neither Mr. Altahawi nor Adamson Brothers Corp. sells securities.</li>
 <li><strong>List.</strong> Where the plan includes it, complete the exchange application so the securities trade on NASDAQ or NYSE from qualification.</li>
 </ol>
@@ -574,10 +574,10 @@ def rega_body():
 <h2>Candid limits</h2>
 <p>Regulation A+ is not right for every company. Issuers organized outside the U.S. and Canada are not eligible; SEC-reporting companies generally are not either; and a raise without a distribution plan is a filing, not a financing. The first conversation in every engagement is whether this path fits, and the answer is sometimes no. That candor is the practice.</p>
 <hr>
-<p>Discuss an offering plan: <a href="/contact/">contact the practice</a> or <a href="{WA}" target="_blank" rel="noopener">WhatsApp +1 949 529 2500</a>.</p>
+<p>Discuss an issuer-driven offering plan: <a href="/contact/">contact the practice</a> or <a href="{WA}" target="_blank" rel="noopener">WhatsApp +1 949 529 2500</a>.</p>
 """
     return (head("regulation-a-going-public") + nav("regulation-a-going-public")
-            + page_hero("Regulation A+ and going public", "The JOBS Act &ldquo;mini-IPO&rdquo; and the offering toolkit, every raise self-directed by the issuer.")
+            + page_hero("Regulation A+ and going public", "The JOBS Act &ldquo;mini-IPO&rdquo; and the issuer-driven offering toolkit, every raise self-directed by the issuer.")
             + f'<div class="container"><div class="article full"><div class="prose">{prose}</div></div></div>'
             + FOOTER)
 
@@ -677,7 +677,7 @@ def sitemap_body():
         ("/about/", "About Andy Altahawi", "Two professions, four decades: the full professional background."),
         ("/cross-border-practice/", "The cross-border practice", "Coordinated co-counsel across jurisdictions."),
         ("/direct-exchange-listings/", "Direct exchange listings", "NASDAQ and NYSE without an IPO, standards in brief."),
-        ("/regulation-a-going-public/", "Regulation A+ and going public", "The mini-IPO and the offering toolkit."),
+        ("/regulation-a-going-public/", "Regulation A+ and going public", "The mini-IPO and the issuer-driven offering toolkit."),
         ("/record/", "Record and regulatory history", "The published record, from the primary sources."),
         ("/record/longfin-statement/", "The Longfin matter, statement", "Mr. Altahawi's statement, on his official website."),
         ("/sec-comments/", "Public SEC comments", "Four comment letters in the SEC public file."),
@@ -695,7 +695,7 @@ def sitemap_body():
 
 def contact_body():
     main = f"""
-<p class="lead">Consultations on cross-border matters, direct exchange listings, and Regulation A+ offerings are confidential and without obligation. Law firm co-counsel inquiries are welcome.</p>
+<p class="lead">Consultations on cross-border matters, direct exchange listings, and issuer-driven Regulation A+ offerings are confidential and without obligation. Law firm co-counsel inquiries are welcome.</p>
 <div class="contact-main">
   <a class="btn btn-primary" href="mailto:{EMAIL}">Email {EMAIL}</a>
   <a class="btn" href="{WA}" target="_blank" rel="noopener">WhatsApp +1 949 529 2500</a>
@@ -703,7 +703,7 @@ def contact_body():
 </div>
 """
     aside = """
-<div class="wellbox"><h3>For companies</h3><p>A sentence or two about your company, its jurisdictions, whether financials are audited, and the objective: a U.S. listing, a cross-border offering, or a structuring question. That is enough for a first conversation.</p></div>
+<div class="wellbox"><h3>For companies</h3><p>A sentence or two about your company, its jurisdictions, whether financials are audited, and the objective: a U.S. listing, an issuer-driven cross-border offering, or a structuring question. That is enough for a first conversation.</p></div>
 <div class="wellbox"><h3>For law firms</h3><p>Co-counsel inquiries are welcome: describe the matter's jurisdictions and posture, and where the cross-border or U.S. capital markets piece sits. Conflicts are checked before any substance is discussed.</p></div>
 """
     return (head("contact") + nav("contact")
