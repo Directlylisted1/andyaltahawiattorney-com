@@ -342,7 +342,7 @@ def home_body():
 
 <section class="section">
   <div class="container">
-    <div class="section-head reveal"><h2>The work</h2><p class="lead">Six ways the practice is engaged, by companies and by other law firms.</p></div>
+    <div class="section-head reveal"><h2>Six engagements</h2><p class="lead">How companies and other law firms hire the practice.</p></div>
     <div class="index reveal">
       <div class="index-row"><span class="no">I</span><h3><a href="/cross-border-practice/">Cross-border capital markets</a></h3><p>Foreign issuers entering the U.S. markets, with admitted co-counsel in every seat.</p></div>
       <div class="index-row"><span class="no">II</span><h3><a href="/direct-exchange-listings/">Direct exchange listings</a></h3><p>NASDAQ and NYSE without an IPO: market pricing, no lock-up.</p></div>
@@ -446,7 +446,7 @@ def about_body():
 <p>Mr. Altahawi is best known for his work on direct exchange listings, taking companies onto NASDAQ and the New York Stock Exchange without a traditional underwritten IPO, and on Regulation A+ offerings under the JOBS Act, the &ldquo;mini-IPO&rdquo; path that opened the public markets to growth companies. For international issuers, this is where the two halves of his career meet: the listing method is American; the companies, shareholders, and structures are usually not.</p>
 <h2>How the practice works</h2>
 <p>Mr. Altahawi is an international non-U.S. attorney and does not practice U.S. securities law. His U.S. work is listing advisory and consultancy: readiness assessment, exchange qualification strategy, offering preparation, and transaction coordination. Wherever a matter touches U.S. law, it is handled in co-counsel with U.S.-admitted securities attorneys, who provide the U.S. legal advice and opinions. The same principle governs every other jurisdiction: admitted counsel in every seat, one coordinated team.</p>
-<h2>Transparency</h2>
+<h2>The record, published</h2>
 <p>Mr. Altahawi publishes his professional and regulatory record, from the primary sources, including a full account of the one regulatory matter in his career and his statement on it. Read it at <a href="/record/">Record and Regulatory History</a>.</p>
 """
     return (head("about") + nav("about")
@@ -499,7 +499,7 @@ def practice_body():
 
 def listings_body():
     prose = f"""
-<h2>The concept</h2>
+<h2>What a direct listing is</h2>
 <p>A direct exchange listing (also called a direct listing or non-IPO listing) takes a company onto a national securities exchange by registering its existing shares for public trading, rather than selling new shares through an underwriting syndicate. The market, not an underwriter, discovers the opening price. Existing shareholders gain liquidity from day one, with no lock-up period, no underwriting discount, and substantially lower transaction costs than a traditional initial public offering.</p>
 <p>The disclosure obligations are the same as any public company: a registration statement (Form S-1) or a Regulation A+ offering circular (Form 1-A) reviewed by the SEC, audited financial statements, and ongoing reporting after listing. What changes is the mechanism of arrival, and for most growth companies, that mechanism is decisive.</p>
 <blockquote>The traditional IPO was built for a handful of very large offerings a year. The direct exchange path was built for everyone else.</blockquote>
@@ -598,7 +598,7 @@ def record_body():
     return (head("record") + nav("record")
             + page_hero("Record and Regulatory History",
                         fileline="Canonical publication: andyaltahawi.com/record")
-            + f'<div class="container"><div class="article full"><div class="prose">{prose}</div></div></div>'
+            + f'<div class="container"><div class="article full short"><div class="prose">{prose}</div></div></div>'
             + FOOTER)
 
 
@@ -610,9 +610,9 @@ def longfin_body():
 <p><a href="https://andyaltahawi.com/record/">Professional and regulatory record</a></p>
 """
     return (head("record/longfin-statement") + nav("record")
-            + page_hero("The Longfin Matter &mdash; Statement",
+            + page_hero("The Longfin Matter: Statement",
                         fileline="Canonical publication: andyaltahawi.com/record/longfin-statement")
-            + f'<div class="container"><div class="article full"><div class="prose">{prose}</div></div></div>'
+            + f'<div class="container"><div class="article full short"><div class="prose">{prose}</div></div></div>'
             + FOOTER)
 
 
@@ -652,6 +652,10 @@ def sec_comments_body():
 def gallery_body():
     cards = []
     for f, focus, subject, desc in GALLERY:
+        # the title carries the name; descriptions open with the place or moment
+        if desc.startswith("Andy Altahawi "):
+            desc = desc[len("Andy Altahawi "):]
+            desc = desc[0].upper() + desc[1:]
         w, h = img_size(f"img/gallery/{f}")
         pos = f' style="object-position:{focus}"' if focus else ""
         cards.append(f"""
